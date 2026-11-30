@@ -10,11 +10,11 @@ compatibility-checking PC configurator — built end to end in Angular 22. Fully
 
 | Home | Catalog filters |
 | --- | --- |
-| ![Home page](docs/screenshots/home.png) | ![Catalog with filters applied](docs/screenshots/catalog-filters.png) |
+| ![Home page](../docs/screenshots/home.png) | ![Catalog with filters applied](../docs/screenshots/catalog-filters.png) |
 
 | PC configurator | Order confirmation |
 | --- | --- |
-| ![PC configurator](docs/screenshots/configurator.png) | ![Checkout confirmation showing a configured PC](docs/screenshots/checkout-confirmation.png) |
+| ![PC configurator](../docs/screenshots/configurator.png) | ![Checkout confirmation showing a configured PC](../docs/screenshots/checkout-confirmation.png) |
 
 ## What this demonstrates
 
@@ -38,7 +38,7 @@ nvm use && npm install && npm start   # http://localhost:4200
 
 ## Architecture
 
-Full rationale lives in [`docs/mvp.md`](docs/mvp.md#architecture-notes); the short version:
+Full rationale lives in [`docs/mvp.md`](../docs/mvp.md#architecture-notes); the short version:
 
 - **Structure**: flat `src/app/{pages,components,models,services,guards,interceptors}/`,
   organized by type rather than by feature — a deliberate choice for a project this size over the

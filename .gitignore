@@ -1,0 +1,18 @@
+# Repo-wide only. Each application keeps its own build output rules in
+# frontend/.gitignore and backend/.gitignore.
+
+# IDEs and editors
+.idea/
+*.iml
+/.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Private planning documents, kept locally only
+docs/Angular-Computer-Shop-Claude-Anleitung.pdf
+docs/Angular-Computer-Shop-Projektplan.pdf
+docs/UI-DesignPCShop.pdf
+docs/early_figma_mockup.png
+docs/hero_banner_layout_problem.png
