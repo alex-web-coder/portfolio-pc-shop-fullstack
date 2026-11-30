@@ -1,0 +1,9 @@
+# The image is built from the repository root (backend/Dockerfile). Keep local
+# build output and dependencies out of the build context.
+.git
+docs
+**/node_modules
+frontend/dist
+frontend/.angular
+backend/build
+backend/.gradle

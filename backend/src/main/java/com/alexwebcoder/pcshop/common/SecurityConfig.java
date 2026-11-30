@@ -17,7 +17,8 @@ import org.springframework.web.cors.UrlBasedCorsConfigurationSource;
 
 /**
  * There is no login yet, so security here means a small attack surface: every
- * open endpoint is listed explicitly and everything else is denied.
+ * open API endpoint is listed explicitly, reading the site is open, and
+ * everything else is denied.
  */
 @Configuration
 class SecurityConfig {
@@ -35,6 +36,11 @@ class SecurityConfig {
                         .requestMatchers(HttpMethod.GET, "/actuator/health").permitAll()
                         .requestMatchers(HttpMethod.GET, "/swagger-ui.html", "/swagger-ui/**", "/v3/api-docs/**")
                         .permitAll()
+                        // Anything else under the API and Actuator stays closed...
+                        .requestMatchers("/api/**", "/actuator/**").denyAll()
+                        // ...while the bundled Angular site (static files and its client-side
+                        // routes) can be read by anyone, like any public website.
+                        .requestMatchers(HttpMethod.GET, "/**").permitAll()
                         .anyRequest().denyAll())
                 .sessionManagement(session -> session.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
                 // CSRF attacks ride on credentials the browser sends automatically, like a

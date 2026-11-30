@@ -21,7 +21,10 @@ services:
 
   backend:
     profiles: [app]
-    build: ./backend
+    # Spring Boot with the Angular site bundled in, built from the repository root.
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
     depends_on:
       postgres:
         condition: service_healthy

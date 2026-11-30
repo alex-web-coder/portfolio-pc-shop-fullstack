@@ -52,6 +52,10 @@ com.alexwebcoder.pcshop
   catalog's repositories.
 - **Errors** are thrown as meaningful exceptions and turned into Problem Details in one place,
   `GlobalExceptionHandler`. Unexpected errors are logged and answered with a generic `500`.
+- **The site**: the Docker image builds the Angular app and puts it into `static/`, so the same
+  container serves the site and the API. `SiteConfig` answers Angular routes such as `/checkout`
+  with `index.html`; missing files and unknown API paths stay errors. Without the bundled site
+  (`bootRun`, plain `bootJar`) the backend is API-only and the site comes from `ng serve`.
 
 ### Data
 
@@ -74,7 +78,8 @@ Flyway owns the schema (`ddl-auto=validate`); migrations live in
 There is no login yet, so the aim is a small attack surface:
 
 - One `SecurityFilterChain` that opens exactly the four API endpoints, Swagger and
-  `/actuator/health`. Everything else is denied.
+  `/actuator/health`. Any other path under `/api` or `/actuator` is denied; reading the site
+  (`GET` on anything else) is open; every other method is denied.
 - Stateless: no sessions, no form login, no HTTP Basic. CSRF protection is off because there are no
   cookies a cross-site request could ride on.
 - CORS is closed unless `SHOP_CORS_ALLOWEDORIGINS` lists origins.
@@ -112,4 +117,6 @@ Integration tests run against a real PostgreSQL 18 through Testcontainers, so Do
   unknown and unavailable products, validation errors per field, configured PCs, demo failure.
 - **Security**: denied methods and paths, oversized fields and bodies, rate limit, a `500` without
   internals, no sessions.
+- **Site**: Angular routes fall back to `index.html`, missing files are a 404 (against a stand-in
+  `index.html` in the test resources).
 - **Unit**: the totals and shipping rule (`OrderPricingTests`).

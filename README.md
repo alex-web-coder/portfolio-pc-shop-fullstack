@@ -24,7 +24,8 @@ Browser ──► Angular dev server :4200 ──/api──► Spring Boot :8080
 ```
 
 - The frontend calls relative `/api/...` paths. In development the Angular dev server proxies them to
-  the backend ([`proxy.conf.json`](frontend/proxy.conf.json)), so no CORS is needed.
+  the backend ([`proxy.conf.json`](frontend/proxy.conf.json)). In the Docker image Spring Boot serves
+  the built site itself. Either way site and API share one origin, so no CORS is needed.
 - The backend serves the catalog read-only and stores orders. It recalculates every price and total
   itself instead of trusting the browser.
 - Cart, comparison, configurator, search and the demo profile stay in the browser, as before.
@@ -53,13 +54,14 @@ cd frontend; npm install; npm start
 If port 5432 is taken by a local PostgreSQL, start the database with `POSTGRES_PORT=5433` and point
 the backend at it with `SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5433/pcshop`.
 
-### 2. Backend and database in Docker with one command
+### 2. Everything in Docker with one command
 
 ```bash
-docker compose --profile app up --build   # API on http://localhost:8080
+docker compose --profile app up --build   # site and API on http://localhost:8080
 ```
 
-The frontend then runs with `cd frontend && npm start` as above.
+The image builds the Angular site and bundles it into the Spring Boot JAR, so one container serves
+the site and the API from the same origin. This is also the shape intended for deployment.
 
 ### 3. Plain JAR
 
