@@ -11,9 +11,11 @@ const MOCK_LATENCY_MS = 300;
 const SIMULATED_ORDER_FAILURE_EMAIL = 'fehler@beispiel.de';
 
 /**
- * Stands in for a real backend: answers the fake `/api/...` paths our services call.
- * Removing this provider (and pointing the paths at a real API) is the whole migration
- * path to a real backend later.
+ * Test fixture: answers the `/api/...` paths our services call with the mock catalog,
+ * so specs run without a backend. The app itself talks to the Spring Boot backend
+ * (see `backend/`); this interceptor is no longer registered in `app.config.ts`.
+ * `mock-api.data.ts` is also the source of the backend's catalog seed, via
+ * `tools/export-mock-catalog.ts`.
  */
 export const mockApiInterceptor: HttpInterceptorFn = (req, next) => {
   if (req.url === '/api/categories') {
