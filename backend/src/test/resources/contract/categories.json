@@ -1,0 +1,90 @@
+[
+  {
+    "id": "cat-1",
+    "slug": "graphics-cards",
+    "name": {
+      "de": "Grafikkarten",
+      "en": "Graphics cards"
+    },
+    "filterSpecKey": "vram",
+    "imageUrl": "images/categories/graphics-cards.png"
+  },
+  {
+    "id": "cat-2",
+    "slug": "processors",
+    "name": {
+      "de": "Prozessoren",
+      "en": "Processors"
+    },
+    "filterSpecKey": "cores",
+    "imageUrl": "images/categories/processors.png"
+  },
+  {
+    "id": "cat-3",
+    "slug": "mainboards",
+    "name": {
+      "de": "Mainboards",
+      "en": "Mainboards"
+    },
+    "filterSpecKey": "formFactor",
+    "imageUrl": "images/categories/mainboards.png"
+  },
+  {
+    "id": "cat-4",
+    "slug": "memory",
+    "name": {
+      "de": "Arbeitsspeicher",
+      "en": "Memory"
+    },
+    "filterSpecKey": "capacity",
+    "imageUrl": "images/categories/memory.png"
+  },
+  {
+    "id": "cat-5",
+    "slug": "power-supplies",
+    "name": {
+      "de": "Netzteile",
+      "en": "Power supplies"
+    },
+    "filterSpecKey": "wattage",
+    "imageUrl": "images/categories/power-supplies.png"
+  },
+  {
+    "id": "cat-6",
+    "slug": "cases",
+    "name": {
+      "de": "Gehäuse",
+      "en": "Cases"
+    },
+    "filterSpecKey": "formFactor",
+    "imageUrl": "images/categories/cases.png"
+  },
+  {
+    "id": "cat-7",
+    "slug": "storage",
+    "name": {
+      "de": "Speicher",
+      "en": "Storage"
+    },
+    "filterSpecKey": "capacity",
+    "imageUrl": "images/categories/storage.png"
+  },
+  {
+    "id": "cat-8",
+    "slug": "coolers",
+    "name": {
+      "de": "CPU-Kühler",
+      "en": "CPU coolers"
+    },
+    "imageUrl": "images/categories/coolers.png"
+  },
+  {
+    "id": "cat-9",
+    "slug": "prebuilt-pcs",
+    "name": {
+      "de": "Komplett-PCs",
+      "en": "Prebuilt PCs"
+    },
+    "imageUrl": "images/categories/prebuilt-pcs.png"
+  }
+]

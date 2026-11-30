@@ -1,0 +1,2212 @@
+[
+  {
+    "id": "gpu-1",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 4070 SUPER 12 GB",
+      "en": "GeForce RTX 4070 SUPER 12 GB"
+    },
+    "description": {
+      "de": "Starke Leistung für 1440p-Gaming mit 12 GB GDDR6X-Speicher.",
+      "en": "Strong performance for 1440p gaming with 12 GB of GDDR6X memory."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 79900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "12 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "305 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "220 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-1.png"
+  },
+  {
+    "id": "gpu-2",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "Radeon RX 7700 XT 12 GB",
+      "en": "Radeon RX 7700 XT 12 GB"
+    },
+    "description": {
+      "de": "Ausgewogene Karte für hohe Bildraten bei 1440p.",
+      "en": "Well-balanced card for high frame rates at 1440p."
+    },
+    "manufacturer": "Sapphire",
+    "priceCents": 52900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "AMD"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "12 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "280 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "245 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-2.png"
+  },
+  {
+    "id": "gpu-3",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 4060 8 GB",
+      "en": "GeForce RTX 4060 8 GB"
+    },
+    "description": {
+      "de": "Effiziente Einstiegskarte für 1080p-Gaming.",
+      "en": "Efficient entry-level card for 1080p gaming."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 49900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "8 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "200 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "115 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-3.png"
+  },
+  {
+    "id": "gpu-4",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "Radeon RX 7900 XT 20 GB",
+      "en": "Radeon RX 7900 XT 20 GB"
+    },
+    "description": {
+      "de": "High-End-Karte für 4K-Gaming mit viel Speicherreserve.",
+      "en": "High-end card for 4K gaming with plenty of memory headroom."
+    },
+    "manufacturer": "Sapphire",
+    "priceCents": 84900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "AMD"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "20 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "305 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "320 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-4.png"
+  },
+  {
+    "id": "gpu-5",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 4070 Ti 16 GB",
+      "en": "GeForce RTX 4070 Ti 16 GB"
+    },
+    "description": {
+      "de": "Leistungsstarke Karte für 4K-Gaming und Creator-Workloads.",
+      "en": "High-performance card for 4K gaming and creator workloads."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 124900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "305 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "285 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-5.png"
+  },
+  {
+    "id": "gpu-6",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 5060 8 GB",
+      "en": "GeForce RTX 5060 8 GB"
+    },
+    "description": {
+      "de": "Aktuelle Einstiegskarte der neuen Generation für 1080p-Gaming.",
+      "en": "Current-generation entry card for 1080p gaming."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 48900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "8 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 5.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "230 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "145 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-6.png"
+  },
+  {
+    "id": "gpu-7",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 5070 12 GB",
+      "en": "GeForce RTX 5070 12 GB"
+    },
+    "description": {
+      "de": "Neue Mittelklasse mit GDDR7-Speicher für 1440p-Gaming.",
+      "en": "New-generation mid-range card with GDDR7 memory for 1440p gaming."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 94900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "12 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 5.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "280 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "250 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-7.png"
+  },
+  {
+    "id": "gpu-8",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 5070 Ti 16 GB",
+      "en": "GeForce RTX 5070 Ti 16 GB"
+    },
+    "description": {
+      "de": "Schnelle Karte der neuen Generation für 1440p und 4K.",
+      "en": "Fast current-generation card for 1440p and 4K."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 117900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 5.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "300 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "300 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-8.png"
+  },
+  {
+    "id": "gpu-9",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "GeForce RTX 5080 16 GB",
+      "en": "GeForce RTX 5080 16 GB"
+    },
+    "description": {
+      "de": "High-End-Karte der neuen Generation für 4K-Gaming.",
+      "en": "High-end current-generation card for 4K gaming."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 164900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "NVIDIA"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 5.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "310 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "360 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-9.png"
+  },
+  {
+    "id": "gpu-10",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "Radeon RX 9060 XT 16 GB",
+      "en": "Radeon RX 9060 XT 16 GB"
+    },
+    "description": {
+      "de": "Aktuelle Einstiegskarte der neuen RDNA-4-Generation.",
+      "en": "Current-generation RDNA 4 entry card."
+    },
+    "manufacturer": "Sapphire",
+    "priceCents": 47900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "AMD"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "250 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "150 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-10.png"
+  },
+  {
+    "id": "gpu-11",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "Radeon RX 9070 16 GB",
+      "en": "Radeon RX 9070 16 GB"
+    },
+    "description": {
+      "de": "Ausgewogene RDNA-4-Karte für 1440p-Gaming.",
+      "en": "Well-balanced RDNA 4 card for 1440p gaming."
+    },
+    "manufacturer": "ASRock",
+    "priceCents": 72900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "AMD"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "270 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "220 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-11.png"
+  },
+  {
+    "id": "gpu-12",
+    "categorySlug": "graphics-cards",
+    "name": {
+      "de": "Radeon RX 9070 XT 16 GB",
+      "en": "Radeon RX 9070 XT 16 GB"
+    },
+    "description": {
+      "de": "Schnellste RDNA-4-Karte für 1440p und 4K.",
+      "en": "The fastest RDNA 4 card, for 1440p and 4K."
+    },
+    "manufacturer": "Sapphire",
+    "priceCents": 82900,
+    "available": true,
+    "specs": [
+      {
+        "key": "chipset",
+        "label": {
+          "de": "Chipsatz",
+          "en": "Chipset"
+        },
+        "value": "AMD"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      },
+      {
+        "key": "length",
+        "label": {
+          "de": "Länge",
+          "en": "Length"
+        },
+        "value": "300 mm"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "304 W"
+      }
+    ],
+    "imageUrl": "images/products/gpu-12.png"
+  },
+  {
+    "id": "cpu-1",
+    "categorySlug": "processors",
+    "name": {
+      "de": "Ryzen 7 7800X3D",
+      "en": "Ryzen 7 7800X3D"
+    },
+    "description": {
+      "de": "Gaming-Prozessor mit 3D V-Cache für maximale Bildraten.",
+      "en": "Gaming processor with 3D V-Cache for maximum frame rates."
+    },
+    "manufacturer": "AMD",
+    "priceCents": 34900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "8"
+      },
+      {
+        "key": "threads",
+        "label": {
+          "de": "Threads",
+          "en": "Threads"
+        },
+        "value": "16"
+      },
+      {
+        "key": "baseClock",
+        "label": {
+          "de": "Basistakt",
+          "en": "Base clock"
+        },
+        "value": "4.2 GHz"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "120 W"
+      }
+    ],
+    "imageUrl": "images/products/cpu-1.png"
+  },
+  {
+    "id": "cpu-2",
+    "categorySlug": "processors",
+    "name": {
+      "de": "Ryzen 5 7600",
+      "en": "Ryzen 5 7600"
+    },
+    "description": {
+      "de": "Effizienter Allrounder für Gaming und Alltag.",
+      "en": "Efficient all-rounder for gaming and everyday use."
+    },
+    "manufacturer": "AMD",
+    "priceCents": 18900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "6"
+      },
+      {
+        "key": "threads",
+        "label": {
+          "de": "Threads",
+          "en": "Threads"
+        },
+        "value": "12"
+      },
+      {
+        "key": "baseClock",
+        "label": {
+          "de": "Basistakt",
+          "en": "Base clock"
+        },
+        "value": "3.8 GHz"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "65 W"
+      }
+    ],
+    "imageUrl": "images/products/cpu-2.png"
+  },
+  {
+    "id": "cpu-3",
+    "categorySlug": "processors",
+    "name": {
+      "de": "Ryzen 9 7950X3D",
+      "en": "Ryzen 9 7950X3D"
+    },
+    "description": {
+      "de": "High-End-Prozessor für Gaming und produktive Workloads.",
+      "en": "High-end processor for gaming and productivity workloads."
+    },
+    "manufacturer": "AMD",
+    "priceCents": 69900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "16"
+      },
+      {
+        "key": "threads",
+        "label": {
+          "de": "Threads",
+          "en": "Threads"
+        },
+        "value": "32"
+      },
+      {
+        "key": "baseClock",
+        "label": {
+          "de": "Basistakt",
+          "en": "Base clock"
+        },
+        "value": "4.2 GHz"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "140 W"
+      }
+    ],
+    "imageUrl": "images/products/cpu-3.png"
+  },
+  {
+    "id": "cpu-4",
+    "categorySlug": "processors",
+    "name": {
+      "de": "Core i5-14600K",
+      "en": "Core i5-14600K"
+    },
+    "description": {
+      "de": "Solide Mittelklasse mit gutem Preis-Leistungs-Verhältnis.",
+      "en": "Solid mid-range chip with a good price-to-performance ratio."
+    },
+    "manufacturer": "Intel",
+    "priceCents": 28900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "LGA1700"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "14"
+      },
+      {
+        "key": "threads",
+        "label": {
+          "de": "Threads",
+          "en": "Threads"
+        },
+        "value": "20"
+      },
+      {
+        "key": "baseClock",
+        "label": {
+          "de": "Basistakt",
+          "en": "Base clock"
+        },
+        "value": "3.5 GHz"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "125 W"
+      }
+    ],
+    "imageUrl": "images/products/cpu-4.png"
+  },
+  {
+    "id": "cpu-5",
+    "categorySlug": "processors",
+    "name": {
+      "de": "Core i7-14700K",
+      "en": "Core i7-14700K"
+    },
+    "description": {
+      "de": "Vielseitiger High-End-Prozessor für Gaming und Content Creation.",
+      "en": "Versatile high-end processor for gaming and content creation."
+    },
+    "manufacturer": "Intel",
+    "priceCents": 40900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "LGA1700"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "20"
+      },
+      {
+        "key": "threads",
+        "label": {
+          "de": "Threads",
+          "en": "Threads"
+        },
+        "value": "28"
+      },
+      {
+        "key": "baseClock",
+        "label": {
+          "de": "Basistakt",
+          "en": "Base clock"
+        },
+        "value": "3.4 GHz"
+      },
+      {
+        "key": "tdp",
+        "label": {
+          "de": "TDP",
+          "en": "TDP"
+        },
+        "value": "125 W"
+      }
+    ],
+    "imageUrl": "images/products/cpu-5.png"
+  },
+  {
+    "id": "mb-1",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "TUF Gaming B650-Plus ATX",
+      "en": "TUF Gaming B650-Plus ATX"
+    },
+    "description": {
+      "de": "Robustes ATX-Mainboard für AM5-Prozessoren.",
+      "en": "Sturdy ATX mainboard for AM5 processors."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 17900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5"
+      }
+    ],
+    "imageUrl": "images/products/mb-1.png"
+  },
+  {
+    "id": "mb-2",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "ROG Strix B650E-F Gaming",
+      "en": "ROG Strix B650E-F Gaming"
+    },
+    "description": {
+      "de": "Gaming-Mainboard mit schneller Konnektivität.",
+      "en": "Gaming mainboard with fast connectivity."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 24900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5"
+      }
+    ],
+    "imageUrl": "images/products/mb-2.png"
+  },
+  {
+    "id": "mb-3",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "MAG B760M Mortar",
+      "en": "MAG B760M Mortar"
+    },
+    "description": {
+      "de": "Kompaktes Micro-ATX-Mainboard für Intel-Prozessoren.",
+      "en": "Compact Micro-ATX mainboard for Intel processors."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 15900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "LGA1700"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "Micro-ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5"
+      }
+    ],
+    "imageUrl": "images/products/mb-3.png"
+  },
+  {
+    "id": "mb-4",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "Pro B650M-A",
+      "en": "Pro B650M-A"
+    },
+    "description": {
+      "de": "Preisbewusstes Micro-ATX-Mainboard für AM5.",
+      "en": "Budget-friendly Micro-ATX mainboard for AM5."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 12900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "Micro-ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5"
+      }
+    ],
+    "imageUrl": "images/products/mb-4.png"
+  },
+  {
+    "id": "mb-5",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "ROG Strix Z790-E Gaming",
+      "en": "ROG Strix Z790-E Gaming"
+    },
+    "description": {
+      "de": "High-End-ATX-Mainboard für Intel-Enthusiasten.",
+      "en": "High-end ATX mainboard for Intel enthusiasts."
+    },
+    "manufacturer": "ASUS",
+    "priceCents": 34900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "LGA1700"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5"
+      }
+    ],
+    "imageUrl": "images/products/mb-5.png"
+  },
+  {
+    "id": "mb-6",
+    "categorySlug": "mainboards",
+    "name": {
+      "de": "PRO B760M-P DDR4",
+      "en": "PRO B760M-P DDR4"
+    },
+    "description": {
+      "de": "Preisbewusstes Micro-ATX-Mainboard mit DDR4-Unterstützung für Intel-Prozessoren.",
+      "en": "Budget-friendly Micro-ATX mainboard with DDR4 support for Intel processors."
+    },
+    "manufacturer": "MSI",
+    "priceCents": 12900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "LGA1700"
+      },
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "Micro-ATX"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR4"
+      }
+    ],
+    "imageUrl": "images/products/mb-6.png"
+  },
+  {
+    "id": "ram-1",
+    "categorySlug": "memory",
+    "name": {
+      "de": "FURY Beast 32 GB (2x16 GB) DDR5-6000",
+      "en": "FURY Beast 32 GB (2x16 GB) DDR5-6000"
+    },
+    "description": {
+      "de": "Zuverlässiger DDR5-Kit mit guter Übertaktbarkeit.",
+      "en": "Reliable DDR5 kit with solid overclocking headroom."
+    },
+    "manufacturer": "Kingston",
+    "priceCents": 42900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "32 GB"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5-6000"
+      }
+    ],
+    "imageUrl": "images/products/ram-1.png"
+  },
+  {
+    "id": "ram-2",
+    "categorySlug": "memory",
+    "name": {
+      "de": "Vengeance 16 GB (2x8 GB) DDR5-6000",
+      "en": "Vengeance 16 GB (2x8 GB) DDR5-6000"
+    },
+    "description": {
+      "de": "Solide Einstiegsoption für DDR5-Systeme.",
+      "en": "Solid entry-level option for DDR5 systems."
+    },
+    "manufacturer": "Corsair",
+    "priceCents": 22900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5-6000"
+      }
+    ],
+    "imageUrl": "images/products/ram-2.png"
+  },
+  {
+    "id": "ram-3",
+    "categorySlug": "memory",
+    "name": {
+      "de": "Trident Z5 32 GB (2x16 GB) DDR5-6400",
+      "en": "Trident Z5 32 GB (2x16 GB) DDR5-6400"
+    },
+    "description": {
+      "de": "Schneller DDR5-Kit für Enthusiasten.",
+      "en": "Fast DDR5 kit for enthusiasts."
+    },
+    "manufacturer": "G.Skill",
+    "priceCents": 45900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "32 GB"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5-6400"
+      }
+    ],
+    "imageUrl": "images/products/ram-3.png"
+  },
+  {
+    "id": "ram-4",
+    "categorySlug": "memory",
+    "name": {
+      "de": "FURY Beast 64 GB (2x32 GB) DDR5-5600",
+      "en": "FURY Beast 64 GB (2x32 GB) DDR5-5600"
+    },
+    "description": {
+      "de": "Viel Speicher für Multitasking und Content Creation.",
+      "en": "Plenty of memory for multitasking and content creation."
+    },
+    "manufacturer": "Kingston",
+    "priceCents": 79900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "64 GB"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5-5600"
+      }
+    ],
+    "imageUrl": "images/products/ram-4.png"
+  },
+  {
+    "id": "ram-5",
+    "categorySlug": "memory",
+    "name": {
+      "de": "Vengeance 32 GB (2x16 GB) DDR5-5200",
+      "en": "Vengeance 32 GB (2x16 GB) DDR5-5200"
+    },
+    "description": {
+      "de": "Ausgewogener DDR5-Kit für die meisten Systeme.",
+      "en": "Well-balanced DDR5 kit for most systems."
+    },
+    "manufacturer": "Corsair",
+    "priceCents": 39900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "32 GB"
+      },
+      {
+        "key": "ddrType",
+        "label": {
+          "de": "RAM-Typ",
+          "en": "RAM-Typ"
+        },
+        "value": "DDR5-5200"
+      }
+    ],
+    "imageUrl": "images/products/ram-5.png"
+  },
+  {
+    "id": "psu-1",
+    "categorySlug": "power-supplies",
+    "name": {
+      "de": "750 W 80+ Gold Netzteil",
+      "en": "750 W 80+ Gold power supply"
+    },
+    "description": {
+      "de": "Leise und effizient für die meisten Gaming-PCs.",
+      "en": "Quiet and efficient for most gaming PCs."
+    },
+    "manufacturer": "be quiet!",
+    "priceCents": 8900,
+    "available": true,
+    "specs": [
+      {
+        "key": "wattage",
+        "label": {
+          "de": "Leistung",
+          "en": "Wattage"
+        },
+        "value": "750 W"
+      },
+      {
+        "key": "efficiency",
+        "label": {
+          "de": "Effizienz",
+          "en": "Efficiency rating"
+        },
+        "value": "80+ Gold"
+      }
+    ],
+    "imageUrl": "images/products/psu-1.png"
+  },
+  {
+    "id": "psu-2",
+    "categorySlug": "power-supplies",
+    "name": {
+      "de": "650 W 80+ Bronze Netzteil",
+      "en": "650 W 80+ Bronze power supply"
+    },
+    "description": {
+      "de": "Solide Grundausstattung für kompakte Systeme.",
+      "en": "Solid baseline choice for compact systems."
+    },
+    "manufacturer": "Corsair",
+    "priceCents": 6900,
+    "available": true,
+    "specs": [
+      {
+        "key": "wattage",
+        "label": {
+          "de": "Leistung",
+          "en": "Wattage"
+        },
+        "value": "650 W"
+      },
+      {
+        "key": "efficiency",
+        "label": {
+          "de": "Effizienz",
+          "en": "Efficiency rating"
+        },
+        "value": "80+ Bronze"
+      }
+    ],
+    "imageUrl": "images/products/psu-2.png"
+  },
+  {
+    "id": "psu-3",
+    "categorySlug": "power-supplies",
+    "name": {
+      "de": "850 W 80+ Gold Netzteil",
+      "en": "850 W 80+ Gold power supply"
+    },
+    "description": {
+      "de": "Ausreichend Reserve für High-End-Grafikkarten.",
+      "en": "Plenty of headroom for high-end graphics cards."
+    },
+    "manufacturer": "Corsair",
+    "priceCents": 11900,
+    "available": true,
+    "specs": [
+      {
+        "key": "wattage",
+        "label": {
+          "de": "Leistung",
+          "en": "Wattage"
+        },
+        "value": "850 W"
+      },
+      {
+        "key": "efficiency",
+        "label": {
+          "de": "Effizienz",
+          "en": "Efficiency rating"
+        },
+        "value": "80+ Gold"
+      }
+    ],
+    "imageUrl": "images/products/psu-3.png"
+  },
+  {
+    "id": "psu-4",
+    "categorySlug": "power-supplies",
+    "name": {
+      "de": "1000 W 80+ Platin Netzteil",
+      "en": "1000 W 80+ Platinum power supply"
+    },
+    "description": {
+      "de": "Für High-End-Systeme mit mehreren Grafikkarten.",
+      "en": "For high-end systems with multiple graphics cards."
+    },
+    "manufacturer": "Seasonic",
+    "priceCents": 18900,
+    "available": true,
+    "specs": [
+      {
+        "key": "wattage",
+        "label": {
+          "de": "Leistung",
+          "en": "Wattage"
+        },
+        "value": "1000 W"
+      },
+      {
+        "key": "efficiency",
+        "label": {
+          "de": "Effizienz",
+          "en": "Efficiency rating"
+        },
+        "value": "80+ Platinum"
+      }
+    ],
+    "imageUrl": "images/products/psu-4.png"
+  },
+  {
+    "id": "psu-5",
+    "categorySlug": "power-supplies",
+    "name": {
+      "de": "550 W 80+ Bronze Netzteil",
+      "en": "550 W 80+ Bronze power supply"
+    },
+    "description": {
+      "de": "Sparsame Wahl für Einsteiger-Systeme.",
+      "en": "An economical choice for entry-level systems."
+    },
+    "manufacturer": "EVGA",
+    "priceCents": 5900,
+    "available": true,
+    "specs": [
+      {
+        "key": "wattage",
+        "label": {
+          "de": "Leistung",
+          "en": "Wattage"
+        },
+        "value": "550 W"
+      },
+      {
+        "key": "efficiency",
+        "label": {
+          "de": "Effizienz",
+          "en": "Efficiency rating"
+        },
+        "value": "80+ Bronze"
+      }
+    ],
+    "imageUrl": "images/products/psu-5.png"
+  },
+  {
+    "id": "case-1",
+    "categorySlug": "cases",
+    "name": {
+      "de": "Midi-Tower ATX Gehäuse",
+      "en": "Midi-tower ATX case"
+    },
+    "description": {
+      "de": "Klassisches ATX-Gehäuse mit gutem Airflow.",
+      "en": "Classic ATX case with good airflow."
+    },
+    "manufacturer": "NZXT",
+    "priceCents": 6900,
+    "available": false,
+    "specs": [
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "maxGpuLength",
+        "label": {
+          "de": "Max. Grafikkartenlänge",
+          "en": "Max. graphics card length"
+        },
+        "value": "350 mm"
+      },
+      {
+        "key": "maxCoolerHeight",
+        "label": {
+          "de": "Max. Kühlerhöhe",
+          "en": "Max. cooler height"
+        },
+        "value": "165 mm"
+      }
+    ],
+    "imageUrl": "images/products/case-1.png"
+  },
+  {
+    "id": "case-2",
+    "categorySlug": "cases",
+    "name": {
+      "de": "4000D Airflow ATX",
+      "en": "4000D Airflow ATX"
+    },
+    "description": {
+      "de": "Beliebtes Gehäuse mit optimiertem Luftstrom.",
+      "en": "Popular case with optimized airflow."
+    },
+    "manufacturer": "Corsair",
+    "priceCents": 8900,
+    "available": true,
+    "specs": [
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "maxGpuLength",
+        "label": {
+          "de": "Max. Grafikkartenlänge",
+          "en": "Max. graphics card length"
+        },
+        "value": "360 mm"
+      },
+      {
+        "key": "maxCoolerHeight",
+        "label": {
+          "de": "Max. Kühlerhöhe",
+          "en": "Max. cooler height"
+        },
+        "value": "170 mm"
+      }
+    ],
+    "imageUrl": "images/products/case-2.png"
+  },
+  {
+    "id": "case-3",
+    "categorySlug": "cases",
+    "name": {
+      "de": "Mini-ITX Cube",
+      "en": "Mini-ITX cube"
+    },
+    "description": {
+      "de": "Kompaktes Gehäuse für kleine, starke Systeme.",
+      "en": "Compact case for small, powerful systems."
+    },
+    "manufacturer": "Fractal Design",
+    "priceCents": 7900,
+    "available": true,
+    "specs": [
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "Mini-ITX"
+      },
+      {
+        "key": "maxGpuLength",
+        "label": {
+          "de": "Max. Grafikkartenlänge",
+          "en": "Max. graphics card length"
+        },
+        "value": "260 mm"
+      },
+      {
+        "key": "maxCoolerHeight",
+        "label": {
+          "de": "Max. Kühlerhöhe",
+          "en": "Max. cooler height"
+        },
+        "value": "60 mm"
+      }
+    ],
+    "imageUrl": "images/products/case-3.png"
+  },
+  {
+    "id": "case-4",
+    "categorySlug": "cases",
+    "name": {
+      "de": "Micro-ATX Tower",
+      "en": "Micro-ATX tower"
+    },
+    "description": {
+      "de": "Platzsparendes Gehäuse für Micro-ATX-Builds.",
+      "en": "Space-saving case for Micro-ATX builds."
+    },
+    "manufacturer": "Cooler Master",
+    "priceCents": 5900,
+    "available": true,
+    "specs": [
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "Micro-ATX"
+      },
+      {
+        "key": "maxGpuLength",
+        "label": {
+          "de": "Max. Grafikkartenlänge",
+          "en": "Max. graphics card length"
+        },
+        "value": "320 mm"
+      },
+      {
+        "key": "maxCoolerHeight",
+        "label": {
+          "de": "Max. Kühlerhöhe",
+          "en": "Max. cooler height"
+        },
+        "value": "160 mm"
+      }
+    ],
+    "imageUrl": "images/products/case-4.png"
+  },
+  {
+    "id": "case-5",
+    "categorySlug": "cases",
+    "name": {
+      "de": "Define 7 ATX",
+      "en": "Define 7 ATX"
+    },
+    "description": {
+      "de": "Gedämmtes Gehäuse für leise Systeme.",
+      "en": "Sound-dampened case for quiet systems."
+    },
+    "manufacturer": "Fractal Design",
+    "priceCents": 13900,
+    "available": true,
+    "specs": [
+      {
+        "key": "formFactor",
+        "label": {
+          "de": "Formfaktor",
+          "en": "Form factor"
+        },
+        "value": "ATX"
+      },
+      {
+        "key": "maxGpuLength",
+        "label": {
+          "de": "Max. Grafikkartenlänge",
+          "en": "Max. graphics card length"
+        },
+        "value": "370 mm"
+      },
+      {
+        "key": "maxCoolerHeight",
+        "label": {
+          "de": "Max. Kühlerhöhe",
+          "en": "Max. cooler height"
+        },
+        "value": "185 mm"
+      }
+    ],
+    "imageUrl": "images/products/case-5.png"
+  },
+  {
+    "id": "ssd-1",
+    "categorySlug": "storage",
+    "name": {
+      "de": "NVMe SSD 1 TB (990 Pro)",
+      "en": "NVMe SSD 1 TB (990 Pro)"
+    },
+    "description": {
+      "de": "Schnelle PCIe-4.0-SSD für Betriebssystem und Spiele.",
+      "en": "Fast PCIe 4.0 SSD for the OS and games."
+    },
+    "manufacturer": "Samsung",
+    "priceCents": 21900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "1 TB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      }
+    ],
+    "imageUrl": "images/products/ssd-1.png"
+  },
+  {
+    "id": "ssd-2",
+    "categorySlug": "storage",
+    "name": {
+      "de": "NVMe SSD 2 TB (990 Pro)",
+      "en": "NVMe SSD 2 TB (990 Pro)"
+    },
+    "description": {
+      "de": "Viel Platz für eine große Spielebibliothek.",
+      "en": "Plenty of room for a large game library."
+    },
+    "manufacturer": "Samsung",
+    "priceCents": 39900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "2 TB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      }
+    ],
+    "imageUrl": "images/products/ssd-2.png"
+  },
+  {
+    "id": "ssd-3",
+    "categorySlug": "storage",
+    "name": {
+      "de": "NVMe SSD 500 GB (P3)",
+      "en": "NVMe SSD 500 GB (P3)"
+    },
+    "description": {
+      "de": "Preisbewusste Einstiegs-SSD.",
+      "en": "Budget-friendly entry-level SSD."
+    },
+    "manufacturer": "Crucial",
+    "priceCents": 8900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "500 GB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 3.0"
+      }
+    ],
+    "imageUrl": "images/products/ssd-3.png"
+  },
+  {
+    "id": "ssd-4",
+    "categorySlug": "storage",
+    "name": {
+      "de": "NVMe SSD 1 TB (SN850X)",
+      "en": "NVMe SSD 1 TB (SN850X)"
+    },
+    "description": {
+      "de": "Sehr schnelle SSD für kurze Ladezeiten.",
+      "en": "Very fast SSD for short load times."
+    },
+    "manufacturer": "WD Black",
+    "priceCents": 20900,
+    "available": true,
+    "specs": [
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "1 TB"
+      },
+      {
+        "key": "interface",
+        "label": {
+          "de": "Anschluss",
+          "en": "Interface"
+        },
+        "value": "PCIe 4.0"
+      }
+    ],
+    "imageUrl": "images/products/ssd-4.png"
+  },
+  {
+    "id": "cooler-1",
+    "categorySlug": "coolers",
+    "name": {
+      "de": "Dark Rock Pro 5",
+      "en": "Dark Rock Pro 5"
+    },
+    "description": {
+      "de": "Großer Luftkühler für AM5 und LGA1700.",
+      "en": "Large air cooler for AM5 and LGA1700."
+    },
+    "manufacturer": "be quiet!",
+    "priceCents": 9900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5, LGA1700"
+      },
+      {
+        "key": "coolerHeight",
+        "label": {
+          "de": "Kühlerhöhe",
+          "en": "Cooler height"
+        },
+        "value": "162 mm"
+      }
+    ],
+    "imageUrl": "images/products/cooler-1.png"
+  },
+  {
+    "id": "cooler-2",
+    "categorySlug": "coolers",
+    "name": {
+      "de": "Pure Rock 2",
+      "en": "Pure Rock 2"
+    },
+    "description": {
+      "de": "Kompakter Luftkühler für AM5 und LGA1700.",
+      "en": "Compact air cooler for AM5 and LGA1700."
+    },
+    "manufacturer": "be quiet!",
+    "priceCents": 4900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5, LGA1700"
+      },
+      {
+        "key": "coolerHeight",
+        "label": {
+          "de": "Kühlerhöhe",
+          "en": "Cooler height"
+        },
+        "value": "155 mm"
+      }
+    ],
+    "imageUrl": "images/products/cooler-2.png"
+  },
+  {
+    "id": "cooler-3",
+    "categorySlug": "coolers",
+    "name": {
+      "de": "Low-Profile Kühler (AM5)",
+      "en": "Low-profile cooler (AM5)"
+    },
+    "description": {
+      "de": "Flacher Kühler für kompakte AM5-Gehäuse.",
+      "en": "Flat cooler for compact AM5 cases."
+    },
+    "manufacturer": "AMD",
+    "priceCents": 3900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "coolerHeight",
+        "label": {
+          "de": "Kühlerhöhe",
+          "en": "Cooler height"
+        },
+        "value": "58 mm"
+      }
+    ],
+    "imageUrl": "images/products/cooler-3.png"
+  },
+  {
+    "id": "cooler-4",
+    "categorySlug": "coolers",
+    "name": {
+      "de": "NH-U12A",
+      "en": "NH-U12A"
+    },
+    "description": {
+      "de": "Premium-Luftkühler für AM5 und LGA1700.",
+      "en": "Premium air cooler for AM5 and LGA1700."
+    },
+    "manufacturer": "Noctua",
+    "priceCents": 11900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5, LGA1700"
+      },
+      {
+        "key": "coolerHeight",
+        "label": {
+          "de": "Kühlerhöhe",
+          "en": "Cooler height"
+        },
+        "value": "158 mm"
+      }
+    ],
+    "imageUrl": "images/products/cooler-4.png"
+  },
+  {
+    "id": "pc-1",
+    "categorySlug": "prebuilt-pcs",
+    "name": {
+      "de": "Gaming-PC „Starter\"",
+      "en": "Gaming PC \"Starter\""
+    },
+    "description": {
+      "de": "Ryzen 5 7600, GeForce RTX 4060, 16 GB DDR5 — solider Einstieg ins PC-Gaming.",
+      "en": "Ryzen 5 7600, GeForce RTX 4060, 16 GB DDR5 — a solid start into PC gaming."
+    },
+    "manufacturer": "Alex Web Coder's PC Shop",
+    "priceCents": 165900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "6"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "8 GB"
+      },
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "16 GB"
+      }
+    ],
+    "imageUrl": "images/products/pc-1.png"
+  },
+  {
+    "id": "pc-2",
+    "categorySlug": "prebuilt-pcs",
+    "name": {
+      "de": "Gaming-PC „Performance\"",
+      "en": "Gaming PC \"Performance\""
+    },
+    "description": {
+      "de": "Ryzen 7 7800X3D, GeForce RTX 4070 SUPER, 32 GB DDR5 — für 1440p und hohe Bildraten.",
+      "en": "Ryzen 7 7800X3D, GeForce RTX 4070 SUPER, 32 GB DDR5 — built for 1440p and high frame rates."
+    },
+    "manufacturer": "Alex Web Coder's PC Shop",
+    "priceCents": 261900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "8"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "12 GB"
+      },
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "32 GB"
+      }
+    ],
+    "imageUrl": "images/products/pc-2.png"
+  },
+  {
+    "id": "pc-3",
+    "categorySlug": "prebuilt-pcs",
+    "name": {
+      "de": "Workstation „Creator\"",
+      "en": "Workstation \"Creator\""
+    },
+    "description": {
+      "de": "Ryzen 9 7950X3D, GeForce RTX 4070 Ti SUPER, 64 GB DDR5 — für Gaming und Content Creation.",
+      "en": "Ryzen 9 7950X3D, GeForce RTX 4070 Ti SUPER, 64 GB DDR5 — for gaming and content creation."
+    },
+    "manufacturer": "Alex Web Coder's PC Shop",
+    "priceCents": 437900,
+    "available": true,
+    "specs": [
+      {
+        "key": "socket",
+        "label": {
+          "de": "Sockel",
+          "en": "Socket"
+        },
+        "value": "AM5"
+      },
+      {
+        "key": "cores",
+        "label": {
+          "de": "Kerne",
+          "en": "Cores"
+        },
+        "value": "16"
+      },
+      {
+        "key": "vram",
+        "label": {
+          "de": "Grafikspeicher",
+          "en": "Video memory"
+        },
+        "value": "16 GB"
+      },
+      {
+        "key": "capacity",
+        "label": {
+          "de": "Kapazität",
+          "en": "Capacity"
+        },
+        "value": "64 GB"
+      }
+    ],
+    "imageUrl": "images/products/pc-3.png"
+  }
+]
