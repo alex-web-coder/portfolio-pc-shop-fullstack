@@ -9,7 +9,9 @@ import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.boot.webmvc.test.autoconfigure.AutoConfigureMockMvc;
 import org.springframework.context.annotation.Import;
 import org.springframework.http.HttpStatus;
+import org.springframework.http.MediaType;
 import org.springframework.test.web.servlet.assertj.MockMvcTester;
+import org.springframework.test.web.servlet.assertj.MvcTestResult;
 
 @SpringBootTest
 @AutoConfigureMockMvc
@@ -38,7 +40,40 @@ class SecurityTests {
     }
 
     @Test
+    void rejectsOversizedFieldsAsBadRequest() {
+        String request = OrderRequestBodies.withFullName("x".repeat(201));
+
+        assertThat(postOrder(request))
+                .hasStatus(HttpStatus.BAD_REQUEST)
+                .bodyJson().extractingPath("$.errors[0].field").isEqualTo("contact.fullName");
+    }
+
+    @Test
+    void rejectsBodiesOver64KilobytesAsContentTooLarge() {
+        String request = OrderRequestBodies.withFullName("x".repeat(70 * 1024));
+
+        assertThat(postOrder(request)).hasStatus(HttpStatus.CONTENT_TOO_LARGE);
+    }
+
+    @Test
     void doesNotCreateSessions() {
         assertThat(mvc.get().uri("/api/categories")).doesNotContainHeader("Set-Cookie");
+    }
+
+    private MvcTestResult postOrder(String body) {
+        return mvc.post().uri("/api/orders").contentType(MediaType.APPLICATION_JSON).content(body).exchange();
+    }
+
+    private static final class OrderRequestBodies {
+
+        static String withFullName(String fullName) {
+            return """
+                    {"lines": [{"productId": "gpu-1", "name": {"de": "Name", "en": "Name"},
+                                "priceCents": 79900, "quantity": 1, "specs": []}],
+                     "contact": {"fullName": "%s", "email": "max.mustermann@beispiel.de"},
+                     "shippingAddress": {"street": "Musterstraße 12", "postalCode": "10115", "city": "Berlin", "country": "de"},
+                     "paymentMethod": "card"}
+                    """.formatted(fullName);
+        }
     }
 }

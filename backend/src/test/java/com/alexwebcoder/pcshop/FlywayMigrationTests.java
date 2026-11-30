@@ -20,7 +20,7 @@ class FlywayMigrationTests {
     void appliesAllMigrations() {
         assertThat(jdbc.sql("select version from flyway_schema_history where success order by installed_rank")
                 .query(String.class).list())
-                .containsExactly("1", "2");
+                .containsExactly("1", "2", "3");
     }
 
     @Test

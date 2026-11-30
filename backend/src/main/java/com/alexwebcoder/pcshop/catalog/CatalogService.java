@@ -1,5 +1,6 @@
 package com.alexwebcoder.pcshop.catalog;
 
+import java.util.Collection;
 import java.util.List;
 
 import com.alexwebcoder.pcshop.catalog.dto.CategoryResponse;
@@ -34,6 +35,11 @@ public class CatalogService {
                 ? productRepository.findByCategorySlugOrderBySortOrderAsc(categorySlug)
                 : productRepository.findAllByOrderBySortOrderAsc();
         return products.stream().map(mapper::toResponse).toList();
+    }
+
+    /** The products with these ids; ids that don't exist are simply missing from the result. */
+    public List<ProductResponse> findProductsByIds(Collection<String> ids) {
+        return productRepository.findAllById(ids).stream().map(mapper::toResponse).toList();
     }
 
     public ProductResponse findProduct(String id) {

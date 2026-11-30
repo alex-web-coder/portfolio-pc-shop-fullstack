@@ -24,6 +24,11 @@ spring:
   mvc:
     problemdetails:
       enabled: true
+  web:
+    # The API speaks English: validation messages must not follow the browser's
+    # Accept-Language or the server's OS locale.
+    locale: en
+    locale-resolver: fixed
 
 server:
   port: 8080
@@ -43,6 +48,11 @@ management:
 shop:
   cors:
     allowed-origins: ""
+  demo:
+    # Checkout with this email fails on purpose (500, nothing stored). Empty disables it.
+    failing-order-email: fehler@beispiel.de
+  rate-limit:
+    orders-per-minute: 20
 
 # Swagger UI is part of the portfolio, so it stays on. A deployment can switch it
 # off with SPRINGDOC_SWAGGER_UI_ENABLED=false and SPRINGDOC_API_DOCS_ENABLED=false.
