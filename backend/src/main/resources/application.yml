@@ -1,0 +1,45 @@
+# Defaults for local development. Every value can be overridden through
+# environment variables (e.g. SPRING_DATASOURCE_URL) without rebuilding.
+spring:
+  application:
+    name: pc-shop-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/pcshop
+    # Local Docker database only, not a secret. Real deployments pass
+    # SPRING_DATASOURCE_USERNAME and SPRING_DATASOURCE_PASSWORD.
+    username: pcshop
+    password: pcshop
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  mvc:
+    problemdetails:
+      enabled: true
+
+server:
+  port: 8080
+  error:
+    include-stacktrace: never
+    include-message: never
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+shop:
+  cors:
+    allowed-origins: ""
+
+# Swagger UI is part of the portfolio, so it stays on. A deployment can switch it
+# off with SPRINGDOC_SWAGGER_UI_ENABLED=false and SPRINGDOC_API_DOCS_ENABLED=false.
+springdoc:
+  api-docs:
+    enabled: true
+  swagger-ui:
+    enabled: true
