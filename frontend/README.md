@@ -36,6 +36,8 @@ compatibility-checking PC configurator — built end to end in Angular 22. Fully
 nvm use && npm install && npm start   # http://localhost:4200
 ```
 
+The site needs the backend on port 8080, see [Running it](../README.md#running-it).
+
 ## Architecture
 
 Full rationale lives in [`docs/mvp.md`](../docs/mvp.md#architecture-notes); the short version:
@@ -46,10 +48,13 @@ Full rationale lives in [`docs/mvp.md`](../docs/mvp.md#architecture-notes); the 
 - **State**: Angular signals in plain services (`CartService`, `TranslationService`, …) — no
   external state library. `CartViewService` and `PcConfigurationStore` show the pattern for
   joining/deriving state without duplicating it.
-- **Data access**: services call `HttpClient` against paths like `/api/products`, answered by
-  [`mock-api.interceptor.ts`](src/app/interceptors/mock-api.interceptor.ts) with simulated latency
-  and a documented, deterministic failure trigger (checkout with the email `fehler@beispiel.de`
-  simulates a failed order — never a random failure).
+- **Data access**: services call `HttpClient` against relative paths like `/api/products`, answered
+  by the Spring Boot [backend](../backend/README.md) (the dev server proxies `/api` to it via
+  [`proxy.conf.json`](proxy.conf.json)). Catalog, prices and totals come from the server; cart,
+  comparison, configurator, search and the demo profile stay client-side. Checkout with the email
+  `fehler@beispiel.de` still fails on purpose to show the error path — never a random failure.
+  [`mock-api.interceptor.ts`](src/app/interceptors/mock-api.interceptor.ts) is now a test fixture:
+  the specs register it to run without a backend, and its data is the source of the backend's seed.
 - **i18n**: a custom signal-based `TranslationService` + flat dictionary
   ([`translations.data.ts`](src/app/services/translations.data.ts)), not `@angular/localize`.
   Localize's per-locale-build model can't switch language at runtime without a reload, which would
