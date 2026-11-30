@@ -93,7 +93,8 @@
               "buildTarget": "pc-shop:build:production"
             },
             "development": {
-              "buildTarget": "pc-shop:build:development"
+              "buildTarget": "pc-shop:build:development",
+              "proxyConfig": "proxy.conf.json"
             }
           },
           "defaultConfiguration": "development"

@@ -1,0 +1,34 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: pcshop
+      # Local development only, not a secret.
+      POSTGRES_USER: pcshop
+      POSTGRES_PASSWORD: pcshop
+    ports:
+      # Loopback only, so the database is never reachable from outside this machine.
+      # POSTGRES_PORT avoids a clash with a locally installed Postgres on 5432.
+      - "127.0.0.1:${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      # From image 18 on, the data directory lives below /var/lib/postgresql.
+      - postgres-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pcshop -d pcshop"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    profiles: [app]
+    build: ./backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/pcshop
+    ports:
+      - "127.0.0.1:8080:8080"
+
+volumes:
+  postgres-data:
