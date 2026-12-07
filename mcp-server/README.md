@@ -97,7 +97,8 @@ Without a browser, the Inspector's CLI mode works too:
 npx @modelcontextprotocol/inspector --cli node dist/index.js --method tools/list
 npx @modelcontextprotocol/inspector --cli node dist/index.js \
   --method tools/call --tool-name search_products --tool-arg query="rtx 4070" --tool-arg maxPriceEur=1000
-npx @modelcontextprotocol/inspector --cli http://localhost:3001/mcp --transport http   --method tools/call --tool-name get_product --tool-arg id=gpu-1
+npx @modelcontextprotocol/inspector --cli http://localhost:3001/mcp --transport http \
+  --method tools/call --tool-name get_product --tool-arg id=gpu-1
 ```
 
 ## Connect Claude Desktop

@@ -22,6 +22,10 @@ repository. This repository continues it with a real backend, so it does not run
 
 ```
 Browser ──► Angular dev server :4200 ──/api──► Spring Boot :8080 ──► PostgreSQL :5432
+                                                  │  ▲
+                              chat: Spring AI ──► │  │ ◄── GET /api/...
+                                                  ▼  │
+                                  Claude ◄──  MCP server :3001 (Node)
 ```
 
 - The frontend calls relative `/api/...` paths. In development the Angular dev server proxies them to
@@ -30,6 +34,8 @@ Browser ──► Angular dev server :4200 ──/api──► Spring Boot :8080
 - The backend serves the catalog read-only and stores orders. It recalculates every price and total
   itself instead of trusting the browser.
 - Cart, comparison, configurator, search and the demo profile stay in the browser, as before.
+- The **AI assistant** chat answers through Spring AI and Claude, which find products through the
+  shop's own MCP server. See [docs/chat-assistant.md](docs/chat-assistant.md).
 
 API documentation: **Swagger UI at http://localhost:8080/swagger-ui.html** once the backend runs.
 
@@ -59,7 +65,10 @@ the backend at it with `SPRING_DATASOURCE_URL=jdbc:postgresql://localhost:5433/p
 
 ```bash
 docker compose --profile app up --build   # site and API on http://localhost:8080
+ANTHROPIC_API_KEY=sk-ant-... docker compose --profile app up --build   # the same, with the AI chat on
 ```
+
+Without `ANTHROPIC_API_KEY` everything runs except the chat, which says it is not set up.
 
 The image builds the Angular site and bundles it into the Spring Boot JAR, so one container serves
 the site and the API from the same origin. This is also the shape intended for deployment.

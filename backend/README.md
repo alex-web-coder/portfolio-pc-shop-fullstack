@@ -15,6 +15,7 @@ Interactive documentation: **http://localhost:8080/swagger-ui.html** (spec at `/
 | `GET` | `/api/products?categorySlug=` | All products, or one category's. Unknown slug → `[]` |
 | `GET` | `/api/products/{id}` | One product. Unknown id → `404` |
 | `POST` | `/api/orders` | Places an order → `201` with order number `DEMO-100000`, `DEMO-100001` … |
+| `POST` | `/api/chat` | AI assistant: streams the answer as Server-Sent Events. See [docs/chat-assistant.md](../docs/chat-assistant.md) |
 
 Errors are [RFC 9457 Problem Details](https://www.rfc-editor.org/rfc/rfc9457)
 (`application/problem+json`). Validation errors list every invalid field under `errors`.
@@ -100,6 +101,9 @@ environment variable, without rebuilding:
 | `SHOP_DEMO_FAILING_ORDER_EMAIL` | `fehler@beispiel.de` | Email that fails on purpose; empty disables it |
 | `SHOP_RATE_LIMIT_ORDERS_PER_MINUTE` | `20` | Orders accepted per minute, application-wide |
 | `SHOP_CORS_ALLOWEDORIGINS` | empty | Comma-separated origins allowed to call the API cross-site |
+| `ANTHROPIC_API_KEY` | empty | Key for the AI chat; without it `/api/chat` answers `503` |
+| `MCP_SERVER_URL` | `http://localhost:3001` | MCP server the chat gets its tools from |
+| `SHOP_CHAT_REQUESTS_PER_MINUTE` / `SHOP_CHAT_REQUESTS_PER_DAY` | `10` / `300` | Chat messages answered, application-wide |
 | `SPRINGDOC_SWAGGER_UI_ENABLED` / `SPRINGDOC_API_DOCS_ENABLED` | `true` | Switch Swagger off |
 
 ## Tests

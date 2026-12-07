@@ -28,10 +28,31 @@ services:
     depends_on:
       postgres:
         condition: service_healthy
+      mcp-server:
+        condition: service_healthy
     environment:
       SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/pcshop
+      MCP_SERVER_URL: http://mcp-server:3001
+      # Taken from your shell or a .env file. Without it the shop runs and only the chat is off.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
     ports:
       - "127.0.0.1:8080:8080"
+
+  mcp-server:
+    profiles: [app]
+    # The chat assistant's tools. It calls the backend's REST API only when a tool runs,
+    # so it can start first even though the backend depends on it.
+    build: mcp-server
+    environment:
+      SHOP_API_URL: http://backend:8080
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://localhost:3001/health').then(r => process.exit(r.ok ? 0 : 1), () => process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    ports:
+      # Loopback only: /mcp has no authentication yet. Handy for the MCP Inspector.
+      - "127.0.0.1:3001:3001"
 
 volumes:
   postgres-data:
