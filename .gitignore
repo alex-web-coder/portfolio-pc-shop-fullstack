@@ -16,3 +16,6 @@ docs/Angular-Computer-Shop-Projektplan.pdf
 docs/UI-DesignPCShop.pdf
 docs/early_figma_mockup.png
 docs/hero_banner_layout_problem.png
+
+# Local secrets such as ANTHROPIC_API_KEY (read by docker compose)
+.env

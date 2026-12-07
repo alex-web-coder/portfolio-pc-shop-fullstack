@@ -76,7 +76,7 @@ shop:
   chat:
     requests-per-minute: 10
     # Every answer is a paid LLM call: the daily cap bounds the cost.
-    requests-per-day: 300
+    requests-per-day: 1000
 
 # Swagger UI is part of the portfolio, so it stays on. A deployment can switch it
 # off with SPRINGDOC_SWAGGER_UI_ENABLED=false and SPRINGDOC_API_DOCS_ENABLED=false.

@@ -47,7 +47,7 @@ The cost is an extra network hop and a second service to run.
 | Case | Behaviour |
 | --- | --- |
 | No `ANTHROPIC_API_KEY` | The shop runs normally; `/api/chat` answers `503` and the panel says the assistant is not set up |
-| More than 10 messages a minute or 300 a day, application-wide | `429` with `Retry-After`; the daily cap bounds the LLM cost |
+| More than 10 messages a minute or 1000 a day, application-wide | `429` with `Retry-After`; the daily cap bounds the LLM cost |
 | MCP server down | The backend still starts (the MCP client connects on first use); the answer ends with an `error` event |
 | Invalid conversation | `400` with the invalid fields (roles `user`/`assistant`, at most 20 messages of 4000 characters, last one from the user, language `de`/`en`) |
 | Long answer | `max-tokens: 1024`; the request may take up to 120 s |
@@ -59,7 +59,7 @@ The cost is an extra network hop and a second service to run.
 | `ANTHROPIC_API_KEY` | empty | Anthropic API key; without it the chat is off |
 | `SPRING_AI_ANTHROPIC_CHAT_MODEL` | `claude-haiku-5-5` | Model |
 | `MCP_SERVER_URL` | `http://localhost:3001` | Base address of the MCP server |
-| `SHOP_CHAT_REQUESTS_PER_MINUTE` / `SHOP_CHAT_REQUESTS_PER_DAY` | `10` / `300` | Rate limits |
+| `SHOP_CHAT_REQUESTS_PER_MINUTE` / `SHOP_CHAT_REQUESTS_PER_DAY` | `10` / `1000` | Rate limits |
 
 ## Running it
 

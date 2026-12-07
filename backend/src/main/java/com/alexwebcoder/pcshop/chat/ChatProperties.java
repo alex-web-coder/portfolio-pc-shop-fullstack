@@ -10,5 +10,5 @@ import org.springframework.boot.context.properties.bind.DefaultValue;
 @ConfigurationProperties("shop.chat")
 record ChatProperties(
         @DefaultValue("10") int requestsPerMinute,
-        @DefaultValue("300") int requestsPerDay) {
+        @DefaultValue("1000") int requestsPerDay) {
 }

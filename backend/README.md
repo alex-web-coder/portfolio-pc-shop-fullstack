@@ -103,7 +103,7 @@ environment variable, without rebuilding:
 | `SHOP_CORS_ALLOWEDORIGINS` | empty | Comma-separated origins allowed to call the API cross-site |
 | `ANTHROPIC_API_KEY` | empty | Key for the AI chat; without it `/api/chat` answers `503` |
 | `MCP_SERVER_URL` | `http://localhost:3001` | MCP server the chat gets its tools from |
-| `SHOP_CHAT_REQUESTS_PER_MINUTE` / `SHOP_CHAT_REQUESTS_PER_DAY` | `10` / `300` | Chat messages answered, application-wide |
+| `SHOP_CHAT_REQUESTS_PER_MINUTE` / `SHOP_CHAT_REQUESTS_PER_DAY` | `10` / `1000` | Chat messages answered, application-wide |
 | `SPRINGDOC_SWAGGER_UI_ENABLED` / `SPRINGDOC_API_DOCS_ENABLED` | `true` | Switch Swagger off |
 
 ## Tests
