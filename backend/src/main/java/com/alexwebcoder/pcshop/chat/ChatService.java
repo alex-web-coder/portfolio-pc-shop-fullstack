@@ -5,6 +5,7 @@ import java.util.List;
 import com.alexwebcoder.pcshop.chat.dto.ChatMessageDto;
 import com.alexwebcoder.pcshop.chat.dto.ChatRequest;
 import com.alexwebcoder.pcshop.common.ServiceUnavailableException;
+import org.springframework.ai.anthropic.AnthropicChatOptions;
 import org.springframework.ai.chat.client.ChatClient;
 import org.springframework.ai.chat.messages.AssistantMessage;
 import org.springframework.ai.chat.messages.Message;
@@ -32,7 +33,12 @@ class ChatService {
     ChatService(ChatClient.Builder chatClientBuilder, ToolCallbackProvider mcpTools, ChatRateLimiter rateLimiter,
             @Value("classpath:chat/system-prompt.st") Resource systemPrompt,
             @Value("${spring.ai.anthropic.api-key:}") String apiKey) {
-        this.chatClient = chatClientBuilder.defaultSystem(systemPrompt).build();
+        this.chatClient = chatClientBuilder
+                .defaultSystem(systemPrompt)
+                // Extended thinking adds little to catalog lookups, and the signed thinking blocks
+                // Spring AI sends back during the tool loop are rejected by the API.
+                .defaultOptions(AnthropicChatOptions.builder().thinkingDisabled())
+                .build();
         this.mcpTools = mcpTools;
         this.rateLimiter = rateLimiter;
         this.configured = StringUtils.hasText(apiKey);
