@@ -14,6 +14,7 @@ repository. This repository continues it with a real backend, so it does not run
 | --- | --- |
 | [`frontend/`](frontend/README.md) | Angular 22 app: features, screenshots, architecture, tests |
 | [`backend/`](backend/README.md) | Spring Boot 4 API: architecture, endpoints, configuration, tests |
+| [`mcp-server/`](mcp-server/README.md) | Read-only MCP server: lets Claude Desktop or Claude Code search the catalog |
 | [`tools/`](tools/export-mock-catalog.ts) | Exports the frontend's mock catalog as the backend's seed and API contract |
 | [`docs/`](docs/) | [MVP scope](docs/mvp.md) and the [backend stage 1 brief](docs/backend-stage-1.md) |
 
