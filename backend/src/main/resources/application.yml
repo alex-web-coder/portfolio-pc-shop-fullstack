@@ -24,6 +24,26 @@ spring:
   mvc:
     problemdetails:
       enabled: true
+    async:
+      # Streamed chat answers, including the model's tool calls, may take a while.
+      request-timeout: 120s
+  ai:
+    anthropic:
+      # Never in this file: set ANTHROPIC_API_KEY. Without it the shop runs, only the chat is off.
+      api-key: ${ANTHROPIC_API_KEY:}
+      chat:
+        model: claude-haiku-5-5
+        max-tokens: 1024
+    mcp:
+      client:
+        name: pc-shop-backend
+        request-timeout: 15s
+        # Connect on first use, so the shop starts even while the MCP server is down.
+        initialized: false
+        streamable-http:
+          connections:
+            pc-shop:
+              url: ${MCP_SERVER_URL:http://localhost:3001}
   web:
     # The API speaks English: validation messages must not follow the browser's
     # Accept-Language or the server's OS locale.
@@ -53,6 +73,10 @@ shop:
     failing-order-email: fehler@beispiel.de
   rate-limit:
     orders-per-minute: 20
+  chat:
+    requests-per-minute: 10
+    # Every answer is a paid LLM call: the daily cap bounds the cost.
+    requests-per-day: 300
 
 # Swagger UI is part of the portfolio, so it stays on. A deployment can switch it
 # off with SPRINGDOC_SWAGGER_UI_ENABLED=false and SPRINGDOC_API_DOCS_ENABLED=false.

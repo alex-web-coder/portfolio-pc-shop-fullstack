@@ -29,7 +29,7 @@ class OrderRateLimiter {
         ConsumptionProbe probe = bucket.tryConsumeAndReturnRemaining(1);
         if (!probe.isConsumed()) {
             long retryAfterSeconds = TimeUnit.NANOSECONDS.toSeconds(probe.getNanosToWaitForRefill()) + 1;
-            throw new TooManyRequestsException(retryAfterSeconds);
+            throw new TooManyRequestsException("Too many orders right now. Please try again later.", retryAfterSeconds);
         }
     }
 }

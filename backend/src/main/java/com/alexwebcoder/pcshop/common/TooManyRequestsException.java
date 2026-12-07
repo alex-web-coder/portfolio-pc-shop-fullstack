@@ -1,12 +1,15 @@
 package com.alexwebcoder.pcshop.common;
 
-/** A rate limit was exceeded; the client may try again after {@code retryAfterSeconds}. */
+/**
+ * A rate limit was exceeded; the client may try again after {@code retryAfterSeconds}.
+ * The message is sent to the client as the problem detail.
+ */
 public class TooManyRequestsException extends RuntimeException {
 
     private final long retryAfterSeconds;
 
-    public TooManyRequestsException(long retryAfterSeconds) {
-        super("Rate limit exceeded");
+    public TooManyRequestsException(String message, long retryAfterSeconds) {
+        super(message);
         this.retryAfterSeconds = retryAfterSeconds;
     }
 
