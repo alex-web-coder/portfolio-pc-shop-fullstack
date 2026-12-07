@@ -67,10 +67,26 @@ export async function getJson<T>(path: string): Promise<T> {
   }
 }
 
+export interface Category {
+  id: string;
+  slug: string;
+  name: LocalizedText;
+  filterSpecKey?: string;
+  imageUrl?: string;
+}
+
+export function fetchCategories(): Promise<Category[]> {
+  return getJson<Category[]>("/api/categories");
+}
+
 /** Lists all products, or those of one category. */
 export function fetchProducts(categorySlug?: string): Promise<Product[]> {
   const query = categorySlug ? `?${new URLSearchParams({ categorySlug })}` : "";
   return getJson<Product[]>(`/api/products${query}`);
+}
+
+export function fetchProduct(id: string): Promise<Product> {
+  return getJson<Product>(`/api/products/${encodeURIComponent(id)}`);
 }
 
 function networkError(error: unknown): ShopApiError {

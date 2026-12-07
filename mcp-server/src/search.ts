@@ -14,7 +14,9 @@ export interface SearchFilters {
 /** The compact form the model gets in a result list. */
 export interface ProductSummary {
   id: string;
+  categorySlug: string;
   name: string;
+  manufacturer: string;
   priceEur: number;
   available: boolean;
 }
@@ -35,7 +37,9 @@ export function filterProducts(products: Product[], filters: SearchFilters): Pro
 export function summarize(product: Product): ProductSummary {
   return {
     id: product.id,
+    categorySlug: product.categorySlug,
     name: product.name.en,
+    manufacturer: product.manufacturer,
     priceEur: product.priceCents / 100,
     available: product.available,
   };
