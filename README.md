@@ -73,6 +73,21 @@ Without `ANTHROPIC_API_KEY` everything runs except the chat, which says it is no
 The image builds the Angular site and bundles it into the Spring Boot JAR, so one container serves
 the site and the API from the same origin. This is also the shape intended for deployment.
 
+### On a server (e.g. one AWS EC2 instance)
+
+The same compose file runs the whole stack on one machine. Settings and the API key go into a `.env`
+file next to `compose.yaml`; docker compose reads it, nothing is edited in the repository:
+
+```bash
+git clone <repository-url> && cd portfolio-pc-shop-fullstack   # later: git pull
+cp .env.example .env && nano .env    # ANTHROPIC_API_KEY=..., APP_BIND=0.0.0.0, APP_PORT=80
+chmod 600 .env
+docker compose --profile app up -d --build
+```
+
+Only port 80 needs to be open in the security group. PostgreSQL (5432) and the MCP server (3001)
+stay bound to the server's loopback interface.
+
 ### 3. Plain JAR
 
 ```bash

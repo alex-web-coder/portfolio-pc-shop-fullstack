@@ -36,7 +36,8 @@ services:
       # Taken from your shell or a .env file. Without it the shop runs and only the chat is off.
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
     ports:
-      - "127.0.0.1:8080:8080"
+      # Loopback on 8080 by default. On a server set APP_BIND=0.0.0.0 and APP_PORT=80 in .env.
+      - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8080}:8080"
 
   mcp-server:
     profiles: [app]
