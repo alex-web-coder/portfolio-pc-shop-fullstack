@@ -11,6 +11,7 @@ export const TRANSLATIONS = {
   'nav.components': { de: 'Komponenten', en: 'Components' },
   'nav.prebuiltPcs': { de: 'Komplett-PCs', en: 'Prebuilt PCs' },
   'nav.configurator': { de: 'PC-Konfigurator', en: 'PC Configurator' },
+  'nav.assistant': { de: 'KI-Berater', en: 'AI assistant' },
 
   'header.searchPlaceholder': { de: 'Produkte suchen', en: 'Search products' },
   'header.account': { de: 'Konto', en: 'Account' },
@@ -22,6 +23,43 @@ export const TRANSLATIONS = {
   'pages.cart.title': { de: 'Warenkorb', en: 'Cart' },
   'pages.checkout.title': { de: 'Kasse', en: 'Checkout' },
   'pages.profile.title': { de: 'Profil', en: 'Profile' },
+
+  'chat.title': { de: 'KI-Berater', en: 'AI assistant' },
+  'chat.open': { de: 'KI-Berater öffnen', en: 'Open the AI assistant' },
+  'chat.close': { de: 'Schließen', en: 'Close' },
+  'chat.clear': { de: 'Neues Gespräch', en: 'New conversation' },
+  'chat.greeting': {
+    de: 'Hallo! Ich helfe dir, die passende Hardware zu finden. Frag mich nach Produkten, Preisen, Verfügbarkeit oder technischen Daten.',
+    en: 'Hi! I help you find the right hardware. Ask me about products, prices, availability or specs.',
+  },
+  'chat.mcpNote': {
+    de: 'Demo: Der Assistent ist ein KI-Modell, das den Katalog über einen MCP-Server (Model Context Protocol) durchsucht. Antworten können Fehler enthalten.',
+    en: 'Demo: the assistant is an AI model that searches the catalog through an MCP (Model Context Protocol) server. Answers may contain mistakes.',
+  },
+  'chat.suggestion1': {
+    de: 'Welche Grafikkarten unter 800 € sind lieferbar?',
+    en: 'Which graphics cards under €800 are in stock?',
+  },
+  'chat.suggestion2': { de: 'Ich suche einen leisen CPU-Kühler.', en: "I'm looking for a quiet CPU cooler." },
+  'chat.suggestion3': {
+    de: 'Welcher Komplett-PC eignet sich für 1440p-Gaming?',
+    en: 'Which prebuilt PC is good for 1440p gaming?',
+  },
+  'chat.placeholder': { de: 'Deine Frage …', en: 'Your question …' },
+  'chat.send': { de: 'Senden', en: 'Send' },
+  'chat.thinking': { de: 'Sucht im Katalog …', en: 'Searching the catalog …' },
+  'chat.error.busy': {
+    de: 'Der Berater ist gerade sehr gefragt. Bitte versuch es gleich noch einmal.',
+    en: 'The assistant is very busy right now. Please try again in a moment.',
+  },
+  'chat.error.unavailable': {
+    de: 'Der KI-Berater ist auf diesem Server nicht eingerichtet.',
+    en: 'The AI assistant is not set up on this server.',
+  },
+  'chat.error.generic': {
+    de: 'Der Berater konnte gerade nicht antworten. Bitte versuch es später noch einmal.',
+    en: 'The assistant could not answer right now. Please try again later.',
+  },
 
   'demoBanner.text': { de: 'Demo-Shop – keine echten Bestellungen', en: 'Demo shop – no real orders' },
 

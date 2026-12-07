@@ -1,7 +1,8 @@
 :host {
   position: fixed;
   bottom: var(--space-3);
-  right: var(--space-3);
+  // Leaves room for the chat button in the corner (56px wide).
+  right: calc(var(--space-3) + 56px + var(--space-2));
   z-index: 20;
 }
 

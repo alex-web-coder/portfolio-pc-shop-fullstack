@@ -8,6 +8,7 @@ import { MatBadgeModule } from '@angular/material/badge';
 import { Category } from '../../models/category.model';
 import { CartService } from '../../services/cart.service';
 import { CategoryService } from '../../services/category.service';
+import { ChatService } from '../../services/chat.service';
 import { SearchService } from '../../services/search.service';
 import { ThemeService } from '../../services/theme.service';
 import { TranslationService } from '../../services/translation.service';
@@ -23,6 +24,7 @@ export class Header {
   protected readonly i18n = inject(TranslationService);
   protected readonly cartService = inject(CartService);
   protected readonly themeService = inject(ThemeService);
+  protected readonly chat = inject(ChatService);
   private readonly searchService = inject(SearchService);
   private readonly categoryService = inject(CategoryService);
   private readonly router = inject(Router);

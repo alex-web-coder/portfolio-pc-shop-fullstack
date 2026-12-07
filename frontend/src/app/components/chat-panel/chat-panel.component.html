@@ -1,0 +1,88 @@
+@if (chat.isOpen()) {
+  <section class="panel" role="dialog" [attr.aria-label]="i18n.t('chat.title')" (keydown.escape)="chat.close()">
+    <header class="panel-header">
+      <mat-icon aria-hidden="true">auto_awesome</mat-icon>
+      <h2>{{ i18n.t('chat.title') }}</h2>
+      <button
+        mat-icon-button
+        type="button"
+        [disabled]="chat.messages().length === 0"
+        [attr.aria-label]="i18n.t('chat.clear')"
+        [title]="i18n.t('chat.clear')"
+        (click)="chat.clear()"
+      >
+        <mat-icon>restart_alt</mat-icon>
+      </button>
+      <button mat-icon-button type="button" [attr.aria-label]="i18n.t('chat.close')" (click)="chat.close()">
+        <mat-icon>close</mat-icon>
+      </button>
+    </header>
+
+    <div class="messages" #messageList aria-live="polite">
+      <div class="bubble assistant">
+        <p>{{ i18n.t('chat.greeting') }}</p>
+        <p class="mcp-note">{{ i18n.t('chat.mcpNote') }}</p>
+      </div>
+
+      @if (chat.messages().length === 0) {
+        <div class="suggestions">
+          @for (suggestion of suggestions; track suggestion) {
+            <button type="button" class="suggestion" (click)="ask(i18n.t(suggestion))">{{ i18n.t(suggestion) }}</button>
+          }
+        </div>
+      }
+
+      @for (message of chat.messages(); track $index) {
+        @if (message.content) {
+          <div class="bubble" [class.user]="message.role === 'user'" [class.assistant]="message.role === 'assistant'">
+            @for (part of parts(message); track $index) {
+              @if (part.path) {
+                <a [routerLink]="part.path">{{ part.text }}</a>
+              } @else {
+                <span>{{ part.text }}</span>
+              }
+            }
+          </div>
+        }
+      }
+
+      @if (isThinking()) {
+        <div class="bubble assistant thinking">
+          <span class="dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          {{ i18n.t('chat.thinking') }}
+        </div>
+      }
+
+      @if (chat.error(); as error) {
+        <p class="error" role="alert">{{ i18n.t(error) }}</p>
+      }
+    </div>
+
+    <form class="composer" (ngSubmit)="ask(question())">
+      <textarea
+        #input
+        name="question"
+        rows="2"
+        [maxlength]="maxLength"
+        [placeholder]="i18n.t('chat.placeholder')"
+        [attr.aria-label]="i18n.t('chat.placeholder')"
+        [ngModel]="question()"
+        (ngModelChange)="question.set($event)"
+        (keydown.enter)="onEnter($event)"
+      ></textarea>
+      <button
+        mat-icon-button
+        type="submit"
+        class="send"
+        [disabled]="!question().trim() || chat.isAnswering()"
+        [attr.aria-label]="i18n.t('chat.send')"
+      >
+        <mat-icon>send</mat-icon>
+      </button>
+    </form>
+  </section>
+} @else {
+  <button type="button" class="fab" [attr.aria-label]="i18n.t('chat.open')" [title]="i18n.t('chat.open')" (click)="chat.open()">
+    <mat-icon>auto_awesome</mat-icon>
+  </button>
+}

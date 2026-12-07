@@ -96,4 +96,15 @@
       <a class="nav-link" [routerLink]="link.path" routerLinkActive="active">{{ i18n.t(link.labelKey) }}</a>
     }
   }
+  <button
+    type="button"
+    class="nav-assistant"
+    aria-haspopup="dialog"
+    [class.active]="chat.isOpen()"
+    [attr.aria-expanded]="chat.isOpen()"
+    (click)="chat.toggle()"
+  >
+    <mat-icon aria-hidden="true">auto_awesome</mat-icon>
+    {{ i18n.t('nav.assistant') }}
+  </button>
 </nav>
