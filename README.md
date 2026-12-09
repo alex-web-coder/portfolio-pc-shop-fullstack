@@ -69,24 +69,45 @@ ANTHROPIC_API_KEY=sk-ant-... docker compose --profile app up --build   # the sam
 ```
 
 Without `ANTHROPIC_API_KEY` everything runs except the chat, which says it is not set up.
+The `app` profile also starts the Cloudflare tunnel used on the server; without `TUNNEL_TOKEN` it
+only logs errors and restarts. To leave it out locally, name the backend:
+`docker compose --profile app up --build backend` starts it with its dependencies only.
 
 The image builds the Angular site and bundles it into the Spring Boot JAR, so one container serves
 the site and the API from the same origin. This is also the shape intended for deployment.
 
 ### On a server (e.g. one AWS EC2 instance)
 
-The same compose file runs the whole stack on one machine. Settings and the API key go into a `.env`
-file next to `compose.yaml`; docker compose reads it, nothing is edited in the repository:
+The same compose file runs the whole stack on one machine, published as https://alex-web.shop
+through a [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/).
+The `cloudflared` container opens an outbound connection to Cloudflare, which terminates HTTPS and
+forwards requests to the backend over the compose network. No inbound port is open for the site.
 
-```bash
-git clone <repository-url> && cd portfolio-pc-shop-fullstack   # later: git pull
-cp .env.example .env && nano .env    # ANTHROPIC_API_KEY=..., APP_BIND=0.0.0.0, APP_PORT=80
-chmod 600 .env
-docker compose --profile app up -d --build
+```
+Browser ──HTTPS──► Cloudflare ◄──tunnel (outbound)── cloudflared ──► backend:8080 ──► postgres, mcp-server
 ```
 
-Only port 80 needs to be open in the security group. PostgreSQL (5432) and the MCP server (3001)
-stay bound to the server's loopback interface.
+1. In the Cloudflare dashboard (Zero Trust > Networks > Tunnels) open the tunnel and add a public
+   hostname: `alex-web.shop` -> service `HTTP`, URL `backend:8080`, i.e. `http://backend:8080`.
+   Copy the tunnel token from the install command shown there.
+2. On the server, settings and secrets go into a `.env` file next to `compose.yaml`; docker compose
+   reads it, nothing is edited in the repository and `.env` is never committed:
+
+   ```bash
+   git clone <repository-url> && cd portfolio-pc-shop-fullstack   # later: git pull
+   cp .env.example .env && nano .env    # TUNNEL_TOKEN=..., ANTHROPIC_API_KEY=...
+   chmod 600 .env
+   docker compose --profile app up -d --build
+   ```
+
+   Keep `APP_BIND=127.0.0.1` and `APP_PORT=8080`: the tunnel needs no published port.
+3. In the EC2 security group allow only SSH (22) inbound, ideally from your own IP. Ports 80 and
+   443 stay closed; PostgreSQL (5432), the MCP server (3001) and the backend (8080) are bound to the
+   server's loopback interface.
+
+All services use `restart: unless-stopped`, so the stack comes back on its own after a reboot as
+long as the Docker service starts at boot (`sudo systemctl enable docker`).
+`docker compose logs -f cloudflared` shows whether the tunnel has connected.
 
 ### 3. Plain JAR
 

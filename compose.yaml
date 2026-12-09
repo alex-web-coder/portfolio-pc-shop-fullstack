@@ -1,6 +1,8 @@
 services:
   postgres:
     image: postgres:18
+    # Every long-running service comes back on its own after a reboot of the server (EC2).
+    restart: unless-stopped
     environment:
       POSTGRES_DB: pcshop
       # Local development only, not a secret.
@@ -25,6 +27,7 @@ services:
     build:
       context: .
       dockerfile: backend/Dockerfile
+    restart: unless-stopped
     depends_on:
       postgres:
         condition: service_healthy
@@ -36,7 +39,8 @@ services:
       # Taken from your shell or a .env file. Without it the shop runs and only the chat is off.
       ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
     ports:
-      # Loopback on 8080 by default. On a server set APP_BIND=0.0.0.0 and APP_PORT=80 in .env.
+      # Loopback on 8080, also on a server: the Cloudflare tunnel reaches the backend over the
+      # compose network, so the site is never published on a public interface.
       - "${APP_BIND:-127.0.0.1}:${APP_PORT:-8080}:8080"
 
   mcp-server:
@@ -44,6 +48,7 @@ services:
     # The chat assistant's tools. It calls the backend's REST API only when a tool runs,
     # so it can start first even though the backend depends on it.
     build: mcp-server
+    restart: unless-stopped
     environment:
       SHOP_API_URL: http://backend:8080
     healthcheck:
@@ -54,6 +59,21 @@ services:
     ports:
       # Loopback only: /mcp has no authentication yet. Handy for the MCP Inspector.
       - "127.0.0.1:3001:3001"
+
+  cloudflared:
+    profiles: [app]
+    # Cloudflare Tunnel: an outbound-only connection to Cloudflare, so the server needs no open
+    # inbound port for the site. The public route alex-web.shop -> http://backend:8080 is set up
+    # in the Cloudflare dashboard (Zero Trust > Networks > Tunnels), not here.
+    # Pinned on purpose; bump it by hand after reading the release notes.
+    image: cloudflare/cloudflared:2026.12.0
+    command: tunnel --no-autoupdate run
+    environment:
+      # Taken from .env. Without it the container cannot connect and keeps restarting.
+      TUNNEL_TOKEN: ${TUNNEL_TOKEN:-}
+    restart: unless-stopped
+    depends_on:
+      - backend
 
 volumes:
   postgres-data:
