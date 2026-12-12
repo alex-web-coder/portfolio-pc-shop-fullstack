@@ -52,6 +52,10 @@ spring:
 
 server:
   port: 8080
+  # Behind the Cloudflare tunnel the backend gets plain http, but the browser talks https.
+  # Trusting X-Forwarded-Proto lets Spring see the real scheme, so same-site requests
+  # are not rejected as cross-origin (403).
+  forward-headers-strategy: native
   error:
     include-stacktrace: never
     include-message: never
